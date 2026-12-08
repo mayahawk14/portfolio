@@ -405,7 +405,7 @@ margin-bottom: 0.5rem;
 
 .project-card p {
 color: var(--text-muted);
-margin-bottom: 1.1rem;
+margin-bottom: 1.5rem;
 font-size: 0.95rem;
 }
 
@@ -748,6 +748,11 @@ body {font-family: Verdana, sans-serif; margin:0}
     width: 400px;
     height: auto;
     display: block;
+}
+
+.mySlides p {
+  margin-top: 0;
+  margin-bottom: 1.5em; /* Scales proportionally with the font size */
 }
 
 /* Slides 2 */
