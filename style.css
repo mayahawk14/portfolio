@@ -750,10 +750,6 @@ body {font-family: Verdana, sans-serif; margin:0}
     display: block;
 }
 
-.mySlides p {
-  margin-top: 0;
-  margin-bottom: 1.5em; /* Scales proportionally with the font size */
-}
 
 /* Slides 2 */
 
