@@ -229,6 +229,90 @@ box-shadow: 0 6px 20px var(--primary-glow);
 
 
 
+/* === Desktop Layout (Matches your current look) === */
+.slide-body {
+    display: flex;
+    align-items: flex-start;
+    margin: 0 40px;
+    gap: 20px;
+}
+
+.slide-body-grid {
+    display: grid;
+    place-items: center;
+    margin: 0 40px;
+}
+
+.slide-media {
+    max-width: 400px;
+    max-height: 500px;
+    width: auto;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px; /* optional, keeps corners clean */
+}
+
+.slide-media-wide {
+    max-width: 800px;
+    max-height: 480px;
+    width: 100%;
+    height: auto;
+}
+
+.slide-info {
+    margin: 20px;
+    flex: 1;
+}
+
+.slide-info-wide {
+    margin: 10px 100px;
+}
+
+.modal-flex-row {
+    display: flex;
+    align-items: center;
+    margin: 0 30px 15px 30px;
+    gap: 20px;
+}
+
+/* === Mobile Adjustments (Phones & narrow tablets) === */
+@media (max-width: 768px) {
+    .slide-body,
+    .modal-flex-row {
+        flex-direction: column;
+        align-items: center;
+        margin: 0 12px;
+    }
+
+    .slide-body-grid {
+        margin: 0 12px;
+    }
+
+    .slide-media,
+    .slide-media-wide,
+    .modal-flex-row img {
+        width: 100%;
+        max-width: 100%;
+        max-height: none;
+        height: auto;
+    }
+
+    .slide-info,
+    .slide-info-wide {
+        margin: 15px 0;
+        padding: 0 !important;
+    }
+
+    .about-text {
+        font-size: 1rem !important; /* Slightly smaller text for comfortable phone reading */
+    }
+}
+
+
+
+
+
+
     
 .btn-outline {
 background: transparent;
